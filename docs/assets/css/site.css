@@ -148,7 +148,7 @@ p { margin: 0; }
 .mobile-menu:not([hidden]) > * > *, .mobile-menu:not([hidden]) > .btn { animation: rise 0.5s var(--ease) both; animation-delay: calc(var(--i, 0) * 45ms); }
 
 /* Cascata de abertura: um único momento por página */
-@keyframes rise { from { opacity: 0; transform: translateY(16px); } }
+@keyframes rise { from { opacity: 0; transform: translateY(26px); } }
 @keyframes shoji { from { clip-path: inset(0 50% 0 50%); } to { clip-path: inset(0 0 0 0); } }
 @keyframes settle { from { transform: scale(1.06); } }
 .cascade > * { animation: rise 0.8s var(--ease) both; animation-delay: calc(120ms + var(--i, 0) * 90ms); }
@@ -473,12 +473,12 @@ legend + .hint { margin: -6px 0 12px; }
 
 /* Cascata ao rolar: horizontal (x) e vertical (y), uma vez por bloco */
 [data-stagger] > .st-wait { opacity: 0; transform: translate(var(--dx, 0), var(--dy, 0)); }
-[data-stagger="x"] { --dx: -28px; }
-[data-stagger="y"] { --dy: 28px; }
-[data-stagger] > .st-in { opacity: 1; transform: none; transition: opacity 0.8s var(--ease), transform 0.9s var(--ease); transition-delay: calc(var(--i, 0) * 110ms); }
+[data-stagger="x"] { --dx: -44px; }
+[data-stagger="y"] { --dy: 44px; }
+[data-stagger] > .st-in { opacity: 1; transform: none; transition: opacity 0.9s var(--ease), transform 1.05s var(--ease); transition-delay: calc(var(--i, 0) * 150ms); }
 @media (max-width: 860px) {
   /* No celular, os blocos em linha viram coluna: a cascata passa a ser vertical */
-  [data-stagger="x"] { --dx: 0px; --dy: 28px; }
+  [data-stagger="x"] { --dx: 0px; --dy: 44px; }
 }
 
 .head-grid .h1 { font-size: clamp(40px, 5.4vw, 78px); }
@@ -492,3 +492,17 @@ legend + .hint { margin: -6px 0 12px; }
 }
 .formats-list strong.fmt { display: flex; margin-bottom: 4px; }
 @media (min-width: 861px) { .lang-rules div { grid-template-columns: 220px minmax(0, 1fr); } }
+
+/* Sinal de clique: seta em círculo nos blocos da página inicial */
+.gateway a { padding-right: 72px; }
+.gateway a + a { padding-right: 72px; }
+.go { position: absolute; right: 24px; bottom: 34px; display: grid; place-items: center; width: 44px; height: 44px; border: 1.5px solid var(--ink); border-radius: 50%; color: var(--ink); transition: background-color 0.3s var(--ease-soft), color 0.3s var(--ease-soft), transform 0.4s var(--ease); }
+.gateway a:hover .go { background: var(--ink); color: var(--paper); transform: translateX(4px); }
+/* Ícone de download nos documentos */
+.docs .dl { display: inline-flex; align-items: center; gap: 8px; padding: 8px 14px; border: 1.5px solid var(--ink); border-radius: 999px; color: var(--ink); transition: background-color 0.3s, color 0.3s; }
+.docs a:hover .dl { background: var(--ink); color: var(--paper); }
+@media (max-width: 860px) {
+  .gateway a, .gateway a + a { padding-right: 64px; }
+  .go { right: 0; bottom: auto; top: 50%; transform: translateY(-50%); }
+  .gateway a:hover .go { transform: translateY(-50%); }
+}
