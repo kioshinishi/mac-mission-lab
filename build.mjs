@@ -6,7 +6,11 @@ import { readFileSync, writeFileSync, mkdirSync, readdirSync, statSync, cpSync, 
 import { join, dirname, relative } from 'node:path';
 
 const SRC = 'src';
-const OUT = 'dist';
+// Opções: --out <pasta> (padrão dist) e --base <caminho> (ex.: /mac-mission-lab, para o GitHub Pages)
+const arg = (name, fallback) => { const i = process.argv.indexOf(name); return i > -1 ? process.argv[i + 1] : fallback; };
+const OUT = arg('--out', 'dist');
+const BASE = arg('--base', '').replace(/\/$/, '');
+const withBase = (html) => BASE ? html.replace(/(href|src)="\/(?!\/)/g, `$1="${BASE}/`) : html;
 const partial = (name) => readFileSync(join(SRC, 'partials', name + '.html'), 'utf8');
 
 function pagesIn(dir) {
@@ -43,8 +47,9 @@ mkdirSync(OUT, { recursive: true });
 for (const file of pagesIn(join(SRC, 'pages'))) {
   const target = join(OUT, relative(join(SRC, 'pages'), file));
   mkdirSync(dirname(target), { recursive: true });
-  writeFileSync(target, render(file));
+  writeFileSync(target, withBase(render(file)));
 }
 cpSync(join(SRC, 'assets'), join(OUT, 'assets'), { recursive: true });
 cpSync('public', OUT, { recursive: true });
-console.log('Site montado em dist/');
+writeFileSync(join(OUT, '.nojekyll'), '');
+console.log(`Site montado em ${OUT}/` + (BASE ? ` (base ${BASE})` : ''));

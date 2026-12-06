@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cadastro de interesse | MAC Mission Lab</title>
+<meta name="description" content="Ajude o MAC Mission Lab a planejar as turmas e as datas. As inscrições oficiais serão abertas em uma próxima etapa.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#f5f5f2">
+<link rel="icon" href="/mac-mission-lab/assets/img/mml-emblema.png">
+<link rel="preload" href="/mac-mission-lab/assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/mac-mission-lab/assets/css/site.css">
+<script src="/mac-mission-lab/assets/js/site.js" defer></script>
+</head>
+<body class="">
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header class="site-header">
+  <div class="wrap header-bar">
+    <a class="brand" href="/mac-mission-lab/pt/"><span class="brand-mark" aria-hidden="true"></span>MAC Mission Lab</a>
+
+    <nav class="main-nav" aria-label="Navegação principal">
+      <a href="/mac-mission-lab/pt/">Início</a>
+      <a href="/mac-mission-lab/pt/formatos">Formatos</a>
+      <a href="/mac-mission-lab/pt/formacao">Formação</a>
+      <a href="/mac-mission-lab/pt/livro">O livro</a>
+      <a href="/mac-mission-lab/pt/visao">Visão</a>
+      <a href="/mac-mission-lab/pt/participar" aria-current="page">Como participar</a>
+    </nav>
+
+    <div class="header-actions">
+      <div class="lang">
+        <button class="lang-button" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="lang-menu">
+          Português
+          <svg width="10" height="10" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 3.5l3 3 3-3"/></svg>
+        </button>
+        <ul class="lang-menu" id="lang-menu" aria-label="Idioma" hidden>
+          <li><a href="/mac-mission-lab/pt/" lang="pt-BR" aria-current="true">Português</a></li>
+          <li><button type="button" lang="ja" data-unavailable>日本語</button></li>
+          <li><button type="button" lang="es" data-unavailable>Español</button></li>
+          <li><button type="button" lang="en" data-unavailable>English</button></li>
+        </ul>
+      </div>
+      <a class="btn btn-red header-cta" href="/mac-mission-lab/pt/cadastro">Quero participar</a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Abrir menu">
+        <span aria-hidden="true"></span><span aria-hidden="true"></span>
+      </button>
+    </div>
+  </div>
+
+  <div class="mobile-menu" id="mobile-menu" hidden>
+    <nav aria-label="Navegação principal">
+      <a href="/mac-mission-lab/pt/">Início</a>
+      <a href="/mac-mission-lab/pt/formatos">Formatos</a>
+      <a href="/mac-mission-lab/pt/formacao">Formação</a>
+      <a href="/mac-mission-lab/pt/livro">O livro</a>
+      <a href="/mac-mission-lab/pt/visao">Visão</a>
+      <a href="/mac-mission-lab/pt/participar" aria-current="page">Como participar</a>
+    </nav>
+    <div class="mobile-langs" role="group" aria-label="Idioma">
+      <a href="/mac-mission-lab/pt/" lang="pt-BR" aria-current="true">Português</a>
+      <button type="button" lang="ja" data-unavailable>日本語</button>
+      <button type="button" lang="es" data-unavailable>Español</button>
+      <button type="button" lang="en" data-unavailable>English</button>
+    </div>
+    <a class="btn btn-red btn-block" href="/mac-mission-lab/pt/cadastro">Quero participar</a>
+  </div>
+</header>
+<main id="conteudo">
+<section class="page-head">
+  <div class="wrap form-layout">
+    <aside class="cascade stack-m">
+      <h1 class="h1">Cadastro de interesse</h1>
+      <p class="lead">Ajude o MAC Mission Lab a planejar as turmas e as datas. As inscrições oficiais serão abertas em uma próxima etapa.</p>
+      <ul class="formats-list">
+        <li><strong>Ignition</strong>1 fim de semana, 6 horas. Reflexão sobre o chamado e ação com uma igreja local. Idioma livre, com tradução quando necessário.</li>
+        <li><strong>Immersion</strong>1 semana, 24 horas. Estudos bíblicos, exercícios em equipe e prática com uma igreja anfitriã. Idioma livre.</li>
+        <li><strong>Impact</strong>A partir de 18 anos · Formação intensiva nas férias universitárias. Aulas, prática missionária em equipe e imersão no campo.</li>
+      </ul>
+      <div class="note-ink">
+        <b>Primeiro Impact · 16 de agosto a 15 de setembro de 2027.</b>
+        Aulas e prática em Aichi, imersão em Nagasaki. Investimento estimado de ¥180.000. É preciso conversar em português e japonês. Datas, programação e valor podem mudar.
+      </div>
+      <p class="hint">Nas próximas edições do Impact, os idiomas dependerão do campo missionário. Em futuras edições no Japão, está prevista a participação de quem fala apenas japonês. Em outros campos, poderá ser necessário falar português, inglês ou outro idioma usado no local.</p>
+    </aside>
+
+    <form id="registration-form" action="#" method="post" data-invalid="Confira os campos obrigatórios e tente novamente.">
+      <input type="hidden" name="locale" value="pt">
+      <section class="form-card" aria-labelledby="profile">
+        <h2 id="profile">Dados do candidato</h2>
+        <div class="fields">
+          <label class="field full">Nome completo<input name="name" type="text" autocomplete="name" maxlength="160" required></label>
+          <label class="field full">Contato (telefone, WhatsApp, LINE ou e-mail)<input name="contact" type="text" maxlength="200" required></label>
+          <label class="field">Idade<input name="age" type="number" min="0" step="1" inputmode="numeric" required></label>
+          <label class="field">Igreja<input name="church" type="text" maxlength="160" required></label>
+          <label class="field full">Nome do pastor<input name="pastor" type="text" maxlength="160" required></label>
+        </div>
+        <p class="hint" data-gap="s">Se não se aplica, escreva “Não se aplica”.</p>
+        <p class="hint">A organização da escola usará estes dados para planejar as próximas turmas.</p>
+      </section>
+
+      <section class="form-card" aria-labelledby="survey">
+        <h2 id="survey">Enquete de interesse e disponibilidade</h2>
+
+        <fieldset>
+          <legend>1. Quais formatos despertam seu interesse?</legend>
+          <p class="hint">Você pode marcar mais de uma opção.</p>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="format" value="Ignition">Ignition</label>
+            <label class="choice"><input type="checkbox" name="format" value="Immersion">Immersion</label>
+            <label class="choice"><input type="checkbox" name="format" value="Impact">Impact</label>
+            <label class="choice span2"><input type="checkbox" name="format" value="deciding">Ainda estou decidindo</label>
+            <label class="choice"><input type="checkbox" name="format" value="none">Nenhum no momento</label>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>2. Você teria disponibilidade para a primeira edição do Impact, de 16 de agosto a 15 de setembro de 2027?</legend>
+          <div class="choices col">
+            <label class="choice"><input type="radio" name="availability" value="available" required>Sim, consigo reservar todo o período</label>
+            <label class="choice"><input type="radio" name="availability" value="confirm">Ainda preciso confirmar minha agenda</label>
+            <label class="choice"><input type="radio" name="availability" value="different-date">Tenho interesse no Impact, mas preciso de outra data</label>
+            <label class="choice"><input type="radio" name="availability" value="not-planning">Não pretendo participar do Impact neste momento</label>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>3. O que pode influenciar sua participação?</legend>
+          <p class="hint">Opcional. Você pode marcar mais de uma opção.</p>
+          <div class="chips">
+            <label class="choice"><input type="checkbox" name="factor" value="studies">Calendário de estudos</label>
+            <label class="choice"><input type="checkbox" name="factor" value="work">Trabalho</label>
+            <label class="choice"><input type="checkbox" name="factor" value="cost">Custo ou necessidade de apoio financeiro</label>
+            <label class="choice"><input type="checkbox" name="factor" value="language">Idioma</label>
+            <label class="choice"><input type="checkbox" name="factor" value="other">Outro</label>
+          </div>
+          <label class="field reveal-field" id="other-field" hidden>Especifique o outro motivo<input name="other" maxlength="400" disabled></label>
+        </fieldset>
+
+        <fieldset>
+          <legend>4. Quer receber um aviso quando as inscrições abrirem?</legend>
+          <div class="choices two">
+            <label class="choice"><input type="radio" name="notify" value="yes" required>Sim</label>
+            <label class="choice"><input type="radio" name="notify" value="no">Não</label>
+          </div>
+        </fieldset>
+
+        <fieldset class="reveal-field" id="email-field" hidden>
+          <legend>5. Qual é o seu e-mail?</legend>
+          <div class="field"><input name="email" type="email" autocomplete="email" maxlength="254" aria-label="Qual é o seu e-mail?" disabled></div>
+          <p class="hint" data-gap="xs">Usaremos este e-mail apenas para enviar informações sobre as inscrições.</p>
+        </fieldset>
+      </section>
+
+      <div class="form-submit">
+        <button class="btn btn-red" type="submit">Enviar cadastro</button>
+        <p class="form-status" id="registration-status" role="status" tabindex="-1"></p>
+      </div>
+    </form>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-cta">
+      <p class="footer-cta-date">Primeiro Impact · 16 de agosto a 15 de setembro de 2027.</p>
+      <p class="footer-cta-text">Se você deseja participar da próxima escola, entra aqui.</p>
+      <a class="btn btn-red" href="/mac-mission-lab/pt/cadastro">Quero participar</a>
+    </div>
+
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="/mac-mission-lab/assets/img/mml-emblema.png" alt="MAC Mission Lab" width="348" height="341" loading="lazy">
+        <p>A escola prática de missões para jovens da Missão Apoio no Japão.</p>
+      </div>
+      <nav class="footer-nav" aria-label="Navegação principal">
+        <a href="/mac-mission-lab/pt/">Início</a>
+        <a href="/mac-mission-lab/pt/formatos">Formatos</a>
+        <a href="/mac-mission-lab/pt/formacao">Formação</a>
+        <a href="/mac-mission-lab/pt/livro">O livro</a>
+        <a href="/mac-mission-lab/pt/visao">Visão</a>
+        <a href="/mac-mission-lab/pt/participar">Como participar</a>
+      </nav>
+      <div class="footer-nav" role="group" aria-label="Idioma">
+        <a href="/mac-mission-lab/pt/" lang="pt-BR" aria-current="true">Português</a>
+        <button type="button" lang="ja" data-unavailable>日本語</button>
+        <button type="button" lang="es" data-unavailable>Español</button>
+        <button type="button" lang="en" data-unavailable>English</button>
+      </div>
+    </div>
+
+    <p class="footer-legal">Organizado pela “AMEM - Ação Missionária de Envio e Mobilização” - todos os direitos reservados</p>
+  </div>
+</footer>
+<div class="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>

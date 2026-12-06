@@ -16,7 +16,14 @@ Proposta visual para o site macmissionlab.site, só em português. Todo o texto 
 node build.mjs
 ```
 
-## Publicar no Cloudflare Pages
+## Publicar no GitHub Pages (versão atual)
+
+- `npm run build:github` gera a pasta `docs/` com os caminhos de `/mac-mission-lab`.
+- No GitHub: Settings → Pages → Deploy from a branch → `main` / `docs`.
+- Depois de mudar algo em `src/`, rode o comando de novo e faça commit da pasta `docs/`.
+- No GitHub Pages, o arquivo `_headers` não tem efeito.
+
+## Publicar no Cloudflare Pages (alternativa)
 
 - Comando de build: `node build.mjs`
 - Pasta de saída: `dist`
