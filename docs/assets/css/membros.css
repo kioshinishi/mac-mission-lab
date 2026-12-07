@@ -276,3 +276,13 @@ html[data-theme="dark"] .sk-on-dark { background: var(--skel); }
 .m-ask-card { display: flex; justify-content: space-between; align-items: center; gap: 20px; margin-top: 28px; }
 .m-ask-card .m-h2 { margin-bottom: 6px; }
 @media (max-width: 600px) { .m-ask-card { flex-direction: column; align-items: stretch; } }
+
+/* Configurações minimalista: só ícone e palavra, sem caixa */
+.m-settings-btn { border: 0; padding: 0 6px; min-height: 44px; border-radius: 10px; background: transparent; color: var(--graphite); font-weight: 500; gap: 7px; }
+.m-settings-btn:hover, .m-settings-btn[aria-expanded="true"] { color: var(--ink); background: transparent; }
+.m-settings-btn:hover .m-settings-label, .m-settings-btn[aria-expanded="true"] .m-settings-label { text-decoration: underline; text-underline-offset: 4px; }
+.m-progress-pill { background: transparent; padding: 0 4px; color: var(--graphite); font-weight: 500; }
+.m-header-actions { gap: 14px; }
+@media (max-width: 860px) {
+  .m-settings-btn { width: 44px; justify-content: center; padding: 0; }
+}
