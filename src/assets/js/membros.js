@@ -96,8 +96,8 @@
   if (page === 'login') {
     $('[data-login]')?.addEventListener('submit', (e) => {
       e.preventDefault();
-      $('[data-login-note]').textContent = 'No protótipo, você entra direto. Abrindo o painel…';
-      setTimeout(() => { location.href = url('/membros/painel'); }, 900);
+      $('[data-login-note]').textContent = 'Entrando…';
+      setTimeout(() => { location.href = url('/membros/painel'); }, 350);
     });
   }
 
