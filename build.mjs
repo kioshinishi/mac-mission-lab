@@ -37,7 +37,7 @@ function render(file) {
 
   if (meta.layout === 'bare') return head + body + partial('end');
   if (meta.layout === 'member') {
-    const cur = (html) => ['painel', 'trilha', 'biblioteca'].reduce((h, id) => h.replaceAll(`{{cur:${id}}}`, meta.nav === id ? ' aria-current="page"' : ''), html);
+    const cur = (html) => ['painel', 'capitulos', 'biblioteca'].reduce((h, id) => h.replaceAll(`{{cur:${id}}}`, meta.nav === id ? ' aria-current="page"' : ''), html);
     return head + cur(partial('member-header')) + '<main id="conteudo" class="m-main">\n' + body + '</main>\n' + cur(partial('member-tabbar')) + partial('member-end') + partial('end');
   }
 
