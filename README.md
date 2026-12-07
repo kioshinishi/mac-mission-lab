@@ -10,6 +10,13 @@ Proposta visual para o site macmissionlab.site, só em português. Todo o texto 
 - `public/` — arquivos copiados direto para a raiz: `_headers` (regras de segurança do Cloudflare Pages) e `robots.txt`.
 - `build.mjs` — junta tudo em `dist/`. Sem dependências: só Node.
 
+## Área de membros (protótipo)
+
+- Páginas em `src/pages/membros/`: entrar, painel, trilha, aula (com exercício e "Perguntar ao professor") e biblioteca com leitor.
+- Títulos reais dos Packs e das aulas; o conteúdo aparece como barras cinzas.
+- Preferências: 3 tamanhos de letra e tema claro ou escuro (`assets/js/prefs.js`).
+- Sem servidor: o progresso fica no `localStorage` do aparelho. A versão real usaria Supabase (login e dados) e Resend (e-mail ao professor).
+
 ## Montar
 
 ```

@@ -1,0 +1,22 @@
+<!-- {"title": "Biblioteca | Área de membros", "description": "Área de membros do MAC Mission Lab (protótipo).", "layout": "member", "nav": "biblioteca", "bodyClass": "member\" data-page=\"biblioteca"} -->
+<div class="wrap m-section">
+  <div data-library>
+    <div class="m-cascade">
+      <h1 class="m-title">Biblioteca</h1>
+      <p class="m-sub">Os livros do curso. O leitor guarda a página onde você parou.</p>
+    </div>
+    <div class="m-books" data-books data-gap="m"></div>
+  </div>
+  <div data-book-reader hidden>
+    <div class="m-lesson">
+      <nav class="m-crumbs" aria-label="Caminho"><a href="/membros/biblioteca">Biblioteca</a><span aria-hidden="true">/</span><span data-book-title></span></nav>
+      <div class="bar" data-gap="s" aria-hidden="true"><i data-book-bar></i></div>
+      <div class="m-reader-page" data-book-page aria-label="Página do livro (simulada)"></div>
+      <div class="m-reader-nav">
+        <button class="btn btn-line" type="button" data-book-prev>Anterior</button>
+        <span class="meta" data-book-pos></span>
+        <button class="btn btn-ink" type="button" data-book-next>Próxima</button>
+      </div>
+    </div>
+  </div>
+</div>

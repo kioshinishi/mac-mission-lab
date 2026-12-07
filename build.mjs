@@ -31,9 +31,15 @@ function render(file) {
   let head = partial('head')
     .replaceAll('{{title}}', meta.title)
     .replaceAll('{{description}}', meta.description)
-    .replaceAll('{{bodyClass}}', meta.bodyClass || '');
+    .replaceAll('{{bodyClass}}', meta.bodyClass || '')
+    .replaceAll('{{base}}', BASE)
+    .replaceAll('{{extraHead}}', (meta.layout === 'member' || meta.memberAssets) ? partial('member-head') : '');
 
   if (meta.layout === 'bare') return head + body + partial('end');
+  if (meta.layout === 'member') {
+    const cur = (html) => ['painel', 'trilha', 'biblioteca'].reduce((h, id) => h.replaceAll(`{{cur:${id}}}`, meta.nav === id ? ' aria-current="page"' : ''), html);
+    return head + cur(partial('member-header')) + '<main id="conteudo" class="m-main">\n' + body + '</main>\n' + cur(partial('member-tabbar')) + partial('member-end') + partial('end');
+  }
 
   let header = partial('header');
   for (const id of ['inicio', 'formatos', 'formacao', 'livro', 'visao', 'participar']) {

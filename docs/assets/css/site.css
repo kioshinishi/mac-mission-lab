@@ -506,3 +506,8 @@ legend + .hint { margin: -6px 0 12px; }
   .go { right: 0; bottom: auto; top: 50%; transform: translateY(-50%); }
   .gateway a:hover .go { transform: translateY(-50%); }
 }
+
+.header-login { padding: 8px 6px; font-size: 15px; font-weight: 600; text-decoration: none; text-underline-offset: 4px; white-space: nowrap; }
+.header-login:hover { text-decoration: underline; }
+.mobile-login { margin-bottom: 10px; }
+@media (max-width: 1080px) { .header-login { display: none; } }

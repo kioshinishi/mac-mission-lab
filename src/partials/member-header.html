@@ -1,0 +1,38 @@
+<div class="proto-bar">
+  <span>Protótipo: o conteúdo aparece em barras e o progresso fica salvo só neste aparelho.</span>
+  <button type="button" data-reset>Reiniciar progresso</button>
+</div>
+<header class="m-header">
+  <div class="wrap m-header-bar">
+    <a class="brand" href="/membros/painel"><span class="brand-mark" aria-hidden="true"></span>MAC Mission Lab</a>
+    <nav class="m-nav" aria-label="Área de membros">
+      <a href="/membros/painel"{{cur:painel}}>Painel</a>
+      <a href="/membros/trilha"{{cur:trilha}}>Trilha</a>
+      <a href="/membros/biblioteca"{{cur:biblioteca}}>Biblioteca</a>
+    </nav>
+    <div class="m-header-actions">
+      <span class="m-progress-pill" data-total-pill>0 de 24 aulas</span>
+      <div class="m-prefs">
+        <button class="m-icon-btn" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="prefs-panel" aria-label="Preferências de leitura" data-prefs-toggle>
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2.5 15.5 6.5 4.5l4 11M4 11.5h5"/><path d="M12 15.5l2.75-7.5 2.75 7.5M12.9 13h3.7"/></svg>
+        </button>
+        <div class="m-prefs-panel" id="prefs-panel" hidden>
+          <p class="m-prefs-label" id="font-label">Tamanho da letra</p>
+          <div class="m-seg" role="radiogroup" aria-labelledby="font-label">
+            <button type="button" role="radio" data-font="s" aria-label="Pequeno"><span class="a-s">A</span></button>
+            <button type="button" role="radio" data-font="m" aria-label="Médio"><span class="a-m">A</span></button>
+            <button type="button" role="radio" data-font="l" aria-label="Grande"><span class="a-l">A</span></button>
+          </div>
+          <p class="m-prefs-label" id="theme-label">Tema</p>
+          <div class="m-seg" role="radiogroup" aria-labelledby="theme-label">
+            <button type="button" role="radio" data-theme-set="light">Claro</button>
+            <button type="button" role="radio" data-theme-set="dark">Escuro</button>
+          </div>
+        </div>
+      </div>
+      <a class="m-avatar" href="/membros/" aria-label="Sair">
+        <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M7 3H4v12h3M11 5.5 14.5 9 11 12.5M14.5 9H7"/></svg>
+      </a>
+    </div>
+  </div>
+</header>
